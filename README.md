@@ -97,6 +97,13 @@ The unchanged v10 scripts are kept in
 `CmdStanCompatibilityLayer/test/v10` as that package's tests. See
 [planning_docs/plan.md](planning_docs/plan.md) for how the examples map to v10.
 
+## Pluto notebooks
+
+[CmdStanExamplesPluto.jl](https://github.com/StanJulia/CmdStanExamplesPluto.jl)
+has a Pluto notebook for each example, with plots of the results made with
+CairoMakie and AlgebraOfGraphics. It is not registered either; clone it next
+to this project, as `~/.julia/dev/CmdStanExamplesPluto`, and see its README.
+
 ## License
 
 MIT, see [LICENSE.md](LICENSE.md).
