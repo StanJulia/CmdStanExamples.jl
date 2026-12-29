@@ -1,5 +1,7 @@
 # CmdStanExamples
 
+[![examples](https://github.com/StanJulia/CmdStanExamples.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/StanJulia/CmdStanExamples.jl/actions/workflows/CI.yml?query=branch%3Amain)
+
 The Stan.jl v10 examples, rewritten for [CmdStan.jl](https://github.com/StanJulia/CmdStan.jl). Each example
 is a plain script in `examples/` with `@test` checks of its results.
 
